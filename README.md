@@ -1,23 +1,13 @@
 # Artificial-Intelligence
 
-A personal engineering log for AI/ML — notes, experiments, and code as I work through
-LLM fundamentals, agents, RAG, fine-tuning, and everything in between.
-
-## 📁 Structure
-
-```text
-.
-├── day_1.md            # LLMs 101 — Tokens, Context Window, Temperature
-├── README.md           # You are here
-└── ...                 # More days, experiments, and projects to come
-```
+This is my AI engineering repo where I will post my daily AI engineering progress.
 
 ## 🗺️ Roadmap
 
 Track of what I'm covering and building. Updated as I go.
 
 ### Foundations
-- [x] **Day 1 — LLMs 101**: Tokens, Context Window, Temperature → [`day_1.md`](./day_1.md)
+- [ ] LLMs 101: Tokens, Context Window, Temperature
 - [ ] Prompt engineering patterns (few-shot, CoT, structured output)
 - [ ] Embeddings & vector search
 - [ ] RAG (Retrieval-Augmented Generation)
@@ -42,17 +32,7 @@ Things I'm working with / learning:
 
 ## 🎯 Goal
 
-Build a solid, hands-on foundation in AI engineering — not just theory, but
-working systems, notes on what actually breaks, and reproducible experiments.
-
-## 📓 Notes Convention
-
-Each `day_N.md` file follows a simple format:
-
-1. **Topic** — what I studied
-2. **Key ideas** — the concepts that matter
-3. **My 3-sentence summary** — explained in my own words
-4. **Gotchas / things I hit** — practical friction points
+Build a solid, hands-on foundation in AI engineering — not just theory, but working systems, notes on what actually breaks, and reproducible experiments.
 
 ## 📬 Contact
 
@@ -61,3 +41,4 @@ Each `day_N.md` file follows a simple format:
 ---
 
 *Learning in public. If something here helps you, great. If you spot a mistake, open an issue.*
+
