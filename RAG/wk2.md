@@ -1,4 +1,4 @@
-# Week 2 — AI Engineering Notes
+# RAG — AI Engineering Notes
 ## Day 4 (Mon 14 Dec) — RAG 1: Why LLMs Hallucinate
 
 ### What is hallucination
